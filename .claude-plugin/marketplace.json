@@ -12,7 +12,7 @@
       "name": "cvd-marketing-skills",
       "source": "./plugins/cvd-marketing-skills",
       "description": "17 skills marketing : contexte client, positionnement, ads (créa, Meta, TikTok, budget gaspillé), réseaux sociaux, montage vidéo et sous-titres, GEO, CRO, copywriting, contenu, rétention, tracking, Shopify, et recherche de nouveaux skills.",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "category": "marketing"
     }
   ]
